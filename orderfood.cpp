@@ -23,7 +23,28 @@ void tampilkanStrukAkhir(int totalHarga) {
 
 //(Dari sini) - Adam
 void beriRating() {
-
+    int rating;
+    cout << "Berikan rating anda untuk pelayanan kami (1-5): ";
+    cin >> rating;
+    if(rating >= 5){
+        cout << "Terima kasih banyak!";
+    }
+    else if(rating == 4){
+        cout << "Senang anda puas!";
+    }
+    else if(rating == 3){
+        cout << "Terima kasih masukannya";
+    }
+    else if(rating == 2){
+        cout << "Maaf kurang maksimal";
+    }
+    else if(rating <= 1){
+        cout << "Maaf atas kekurangan nya";
+    }
+    else{
+        cout << "Terima kasih telah berkunjung!";
+    }
+    main();
 }
 //(Sampai sini) - Adam
 
