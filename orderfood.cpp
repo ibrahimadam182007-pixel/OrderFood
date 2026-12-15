@@ -1,31 +1,33 @@
 #include <iostream>
 using namespace std;
 
-// ==========================================
-// DEKLARASI FUNGSI ANGGOTA LAIN (Sementara)
-// ==========================================
+//(Dari sini) - Danish
 void tampilkanHeader() {
-    // Akan diisi Anggota 2
+    
 }
+//(Sampai sini) - Danish
 
+//(Dari sini) - Kusuma
 void tampilkanPromo(int totalHarga) {
-    // Akan diisi Anggota 4
+    
 }
+//(Sampai sini) - Kusuma
 
+//(Dari sini) - Yudha
 void tampilkanStrukAkhir(int totalHarga) {
-    // Akan diisi Anggota 6
     cout << "\n===== TOTAL PEMBAYARAN =====" << endl;
     cout << "Total: Rp" << totalHarga << endl;
     cout << "Terima kasih sudah memesan!" << endl;
 }
+//(Sampai sini) - Yudha
 
+//(Dari sini) - Adam
 void beriRating() {
-    // Akan diisi Anggota 5
-}
 
-// ==========================================
-// FUNGSI DAFTAR MENU (Anggota 3)
-// ==========================================
+}
+//(Sampai sini) - Adam
+
+// (Dari sini) - Anisa
 void tampilkanMenu() {
     cout << "\n===== DAFTAR MENU =====" << endl;
 
@@ -39,11 +41,11 @@ void tampilkanMenu() {
 
     cout << "\n0. Selesai & Bayar" << endl;
 }
+//(Sampai sini) - Anisa
 
-// ==========================================
-// PROGRAM UTAMA (Anggota 1)
-// ==========================================
+
 int main() {
+    // (Dari sini) - Anisa
     int pilihan;
     int totalHarga = 0;
 
@@ -85,6 +87,7 @@ int main() {
         }
 
     } while (pilihan != 0);
+    //(Sampai sini) - Anisa
 
     tampilkanPromo(totalHarga);
     tampilkanStrukAkhir(totalHarga);
