@@ -5,7 +5,7 @@ using namespace std;
 void tampilkanHeader();// -Danish
 void tampilkanPromo(int totalHarga);// -Kusuma
 void tampilkanStrukAkhir(int totalHarga);// -Yudha
-void beriRating();// -Adam
+void beriRating();// - Nugraha
 void tampilkanMenu();// - Anisa
 void tampilkanListPelanggan(string listNamaAntrePelanggan[10]);// - Adam
 
@@ -17,8 +17,11 @@ int main() {
     string listNamaAntrePelanggan[10];
 
     for(int i = 0; i < 10; i++){
-    cout << "Masukkan nama pelanggan: ";
-    cin >> listNamaAntrePelanggan[i];
+        cout << "\n========================================\n";
+        cout << "             NAMA PELANGGAN\n";
+        cout << "========================================\n";
+        cout << "Masukkan nama pelanggan: ";
+        cin >> listNamaAntrePelanggan[i];
     //tampilkanHeader();
     do {
         tampilkanMenu();
@@ -84,7 +87,7 @@ void tampilkanMenu() {
 }
 //(Sampai sini) - Anisa
 
-//(Dari sini) - Adam
+//(Dari sini) - Nugraha
 void beriRating() {
     int rating;
     cout << "Berikan rating anda untuk pelayanan kami (1-5): ";
@@ -108,7 +111,7 @@ void beriRating() {
         cout << "Terima kasih telah berkunjung!";
     }
 }
-//(Sampai sini) - Adam
+//(Sampai sini) - Nugraha
 
 void tampilkanPromo(int totalHarga){
 
@@ -116,18 +119,29 @@ void tampilkanPromo(int totalHarga){
 
 // (Dari sini) - Yudha
 void tampilkanStrukAkhir(int totalHarga) {
-    cout << "\n===== TOTAL PEMBAYARAN =====" << endl;
-    cout << "Total: Rp" << totalHarga << endl;
-    cout << "Terima kasih sudah memesan!" << endl;
+    cout << "\n========================================\n";
+    cout << "            STRUK PEMBAYARAN\n";
+    cout << "========================================\n";
+    cout << "Total Pembayaran : Rp" << totalHarga << "\n";
+    cout << "----------------------------------------\n";
+    cout << "Terima kasih sudah memesan!\n";
+    cout << "========================================\n";
 }
 //(Sampai sini) - Yudha
 
+
+// (Dari sini) - Adam
 void tampilkanListPelanggan(string listNamaAntrePelanggan[10]) {
-    cout << "\n===== LIST PELANGGAN =====" << endl;
+    cout << "\n";
+    cout << "\n========================================\n";
+    cout << "              LIST PELANGGAN\n";
+    cout << "========================================\n";
     for(int i = 0; i < 10; i++){
         if(listNamaAntrePelanggan[i] == ""){
             break;
         }
         cout << "Pelanggan ke-" << (i + 1) << ": " << listNamaAntrePelanggan[i] << endl;
     }
+    cout << "\n";
 }
+// (Sampai sini) - Adam
