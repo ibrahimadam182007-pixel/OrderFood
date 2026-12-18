@@ -114,6 +114,14 @@ void beriRating() {
 //(Sampai sini) - Nugraha
 
 void tampilkanPromo(int totalHarga){
+    cout << "\n================ PROMO =================" << endl;
+    if(totalHarga >= 50000){
+        cout << "Selamat! Anda mendapatkan promo gratis 1 Es Teh!" << endl;
+    }
+    else{
+        cout << "Belanja lebih dari Rp50.000 untuk mendapatkan promo!" << endl;
+    }
+
 
 }
 
